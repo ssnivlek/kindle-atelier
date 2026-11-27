@@ -17,6 +17,8 @@ Os catálogos são capturas integrais; o painel é uma captura parcial dos prime
 
 ## Catálogos OPDS
 
+**Aviso de idioma: português brasileiro (PT-BR).** A interface dos aparelhos de referência, as três capturas reais e as duas demonstrações fictícias usam PT-BR. Os guias são bilíngues; as imagens mantêm os rótulos da interface em português.
+
 ![Página nativa de catálogos OPDS públicos](../assets/screenshots/opds-catalogs.png)
 
 Página inicial do módulo OPDS do KOReader, aberta pelo atalho da interface. As fontes listadas são opções de catálogo; o licenciamento e a disponibilidade de cada obra devem ser conferidos na própria fonte.

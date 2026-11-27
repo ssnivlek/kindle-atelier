@@ -51,6 +51,8 @@ O painel funcional de referência tem oito páginas: **início, ar, ventilação
 
 ### Prints reais dos aparelhos
 
+**Idioma da interface: português brasileiro (PT-BR).** O setup de referência, os prints reais e as demonstrações mostradas aqui estão em PT-BR. A documentação está disponível em inglês e PT-BR; seguir o guia em inglês não altera o idioma da interface do aparelho.
+
 <a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/panel-remote.png" width="245" alt="Página real de controle remoto capturada no Kindle" /></a>
 <a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/opds-catalogs.png" width="245" alt="Tela real de catálogos OPDS públicos" /></a>
 <a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/zenpm-catalog.png" width="245" alt="Tela real do catálogo e menu ZenPM" /></a>

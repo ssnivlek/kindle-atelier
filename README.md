@@ -34,6 +34,8 @@ The working reference dashboard has eight pages: **overview, climate, fan/light,
 
 ### Real device captures
 
+**Interface language: Brazilian Portuguese (PT-BR).** The reference setup, real screenshots and layout demonstrations shown here use PT-BR. The documentation is available in English and PT-BR; reading the English guide does not switch the device interface to English.
+
 <a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/panel-remote.png" width="245" alt="Real remote-navigation page captured on a Kindle" /></a>
 <a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/opds-catalogs.png" width="245" alt="Real native OPDS public catalog screen" /></a>
 <a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/zenpm-catalog.png" width="245" alt="Real ZenPM catalog and operations menu" /></a>

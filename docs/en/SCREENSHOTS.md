@@ -17,6 +17,8 @@ Catalog captures are full-frame. The panel capture records the first 1340 vertic
 
 ## OPDS catalogs
 
+**Language notice: Brazilian Portuguese (PT-BR).** The reference device interface, all three real captures and both fictional layout demonstrations use PT-BR. The guides are bilingual; the images intentionally retain Portuguese interface labels.
+
 ![Native OPDS public catalog page](../../assets/screenshots/opds-catalogs.png)
 
 KOReader's native OPDS start page, opened through the UI shortcut. Listed sources are catalog options; verify each work's licensing and availability at its source.
