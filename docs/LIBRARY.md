@@ -32,3 +32,17 @@ Ao importar coleções programaticamente, use a API nativa. Os campos de ordena�
 Defina uma rotina de importação: validar arquivo → completar metadados/capa → atualizar índice → atualizar associação em coleções → verificar na interface. Cache deve reagir a mudanças, não depender de um marcador que rodou só no primeiro dia.
 
 O exemplo `examples/book_filter.py` é apenas uma política demonstrativa de caminhos/extensões. Ele não detecta DRM, não converte livros e não instala um indexador.
+
+## Downloads no próprio Kindle
+
+Conecte o Wi-Fi e prefira o catálogo nativo/cliente autorizado. Escolha uma edição por vez, valide o download completo e confira capa, autoria e conteúdo antes de atualizar o índice. Também é possível usar uma URL oficial de download em um fluxo local controlado; não registre tokens ou credenciais em logs.
+
+Para obras gratuitas em português, uma fonte usada foi o [Projecto Adamastor](https://projectoadamastor.org/catalogo/). [Project Gutenberg](https://www.gutenberg.org/) e [Standard Ebooks](https://standardebooks.org/) são outras fontes: confira idioma, direitos aplicáveis e disponibilidade da edição. O catálogo não é uma licença universal para todas as obras de um autor.
+
+Não copie a seleção pessoal de outro aparelho para reproduzir o visual. Livros novos devem entrar na biblioteca geral e nas categorias correspondentes; uma coleção separada de novidades não é obrigatória.
+
+## Qualidade e integridade
+
+Valide CRC do ZIP, OPF, capítulos reais, capa e metadados de autoria. Um arquivo que abre pode estar incompleto ou conter avisos de um conversor de demonstração. Uma busca textual negativa não comprova ausência de aviso gravado em imagem.
+
+Se um arquivo próprio estiver corrompido ou contiver texto acidental de conversão, prefira a edição original limpa de fonte autorizada. Qualquer restauração deve manter original e progresso em backup privado, preservar texto da obra, imagens e atribuições e ser verificada por diff. Não remova avisos de direitos ou proteção para contornar restrições de acesso. Uma restauração local não deve ser anunciada como uma nova edição oficial nem como comprovação de completude editorial.

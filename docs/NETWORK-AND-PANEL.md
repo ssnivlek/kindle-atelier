@@ -28,3 +28,37 @@ Este repositório documenta a arquitetura; **não inclui o backend privado, mapa
 Confirme separadamente resposta atual e lista de previsão. Integrações modernas podem obter previsão por uma ação/API própria, não por um atributo antigo da entidade. Consulte a documentação da integração instalada.
 
 Não armazene uma falha como “previsão vazia” por muito tempo. Use TTL curto para erro e maior para sucesso. Se exibir dado anterior, marque-o como desatualizado. O botão Atualizar deve buscar novamente, não apenas reapresentar uma imagem antiga. Nunca mostre valores simulados como telemetria real.
+
+## Ferramentas no SimpleUI: Wi-Fi e modo avião
+
+Na configuração de referência, o menu nativo **Ferramentas → página 2** recebeu **Rede: Wi-Fi e modo avião**, com escolha de rede, modo avião e reconexão privada. Também há um atalho direto para reconectar. Esses atalhos são uma adaptação local; não aparecem automaticamente ao instalar apenas este repositório.
+
+Para reproduzir sem IA, primeiro use o menu de rede disponível na sua versão do KOReader. Se não houver o atalho desejado, consulte o código/documentação da versão e registre um plugin de Ferramentas usando o gerenciador nativo de rede. Não substitua o teclado e o armazenamento de senhas por scripts próprios.
+
+Na referência KOReader 2026.07.1, o comportamento usado foi:
+
+- Wi-Fi já ativo: solicitar a lista pelo fluxo nativo de seleção, forçando uma varredura explícita quando o usuário abre o seletor.
+- Wi-Fi desligado: ativá-lo e então abrir a seleção de redes.
+- Rede protegida: usar o campo de senha mascarado e o teclado nativos; cancelar não deve salvar nem trocar a rede.
+- Modo avião: pedir confirmação antes de desativar o Wi-Fi, pois isso derruba o acesso remoto.
+
+### Por que só aparecia a rede atual?
+
+O backend Kindle podia retornar rapidamente apenas o perfil conectado quando o estado era `CONNECTED`. Para a ação explícita de escolher rede, foi propagado um argumento opcional de varredura forçada através de `kindleScanThenGetResults` e `kindleGetScanList`, respeitado por `NetworkMgr:getNetworkList()`. O caminho normal de reconexão automática foi preservado.
+
+Não aplique um diff por número de linha em outra release. Inspecione as funções da versão instalada, faça um patch mínimo com verificação do arquivo de origem e teste uma rede não salva na lista. Abra e cancele o teclado sem trocar a conexão só para provar o fluxo.
+
+### Reconectar não é apenas ler o estado local
+
+Um estado local `Running` ou um endereço atribuído pode permanecer em cache quando o peer não está acessível. O atalho deve executar, com timeout, uma sondagem real a um destino escolhido localmente pelo usuário e só então informar conectado.
+
+Fluxo recomendado:
+
+1. Verificar Wi-Fi sem bloquear a interface.
+2. Reutilizar o estado autenticado **desse** aparelho; iniciar daemon somente se ele estiver ausente.
+3. Pedir conexão com timeout e executar uma sondagem real de peer.
+4. Mostrar sucesso somente com resposta positiva; em falha, mostrar erro e permitir nova tentativa.
+
+Não mate um daemon saudável, não copie estado de outro aparelho, não resete autenticação e não inclua destino real ou argumento secreto no repositório. Execute a parte lenta de modo assíncrono no KOReader. Autenticação adicional do SSH é diferente da conexão de rede: conclua o check normal do serviço quando exigido, sem contorná-lo.
+
+Testes mínimos: estado em cache sem peer deve falhar; ausência do destino local deve falhar; peer respondendo deve funcionar. Teste simulado cobre a lógica, mas não substitui abrir o botão no aparelho. Um teste já conectado também não prova recuperação completa de uma desconexão.

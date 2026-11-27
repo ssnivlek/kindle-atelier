@@ -4,6 +4,8 @@ No network, credential lookup or value printing. Not a replacement for review.
 """
 from pathlib import Path
 import re
+import hashlib
+import struct
 import subprocess
 import sys
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,6 +17,13 @@ EXPECTED = {
     'profiles/paperwhite4.json', 'profiles/basic2022.json',
     'examples/callable_handler.lua', 'examples/book_filter.py',
     'tools/check_publication.py', 'tools/validate_profiles.py',
+    'docs/PARITY-AND-MAINTENANCE.md', 'docs/SCREENSHOTS.md',
+    'assets/screenshots/opds-catalogs.png',
+    'assets/screenshots/zenpm-catalog.png',
+}
+REVIEWED_PNG = {
+    'assets/screenshots/opds-catalogs.png': '473beac64bfa79b3f1403be1b165cc8f4052763b5f2dcdce77510e79ea40a2c2',
+    'assets/screenshots/zenpm-catalog.png': '739d0c40c177bf4513c3dd61863408a87c4a0d2abb983b03852b14a34237ddbb',
 }
 RULES = {
     'email address': r'[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}',
@@ -41,6 +50,22 @@ for p in ROOT.rglob('*'):
         issues.append((name, 'not on public allowlist'))
         continue
     raw = p.read_bytes()
+    if name in REVIEWED_PNG:
+        if hashlib.sha256(raw).hexdigest() != REVIEWED_PNG[name]:
+            issues.append((name, 'image changed since visual privacy review'))
+        if not raw.startswith(b'\x89PNG\r\n\x1a\n'):
+            issues.append((name, 'not PNG'))
+        else:
+            pos = 8
+            while pos + 12 <= len(raw):
+                size = struct.unpack('>I', raw[pos:pos + 4])[0]
+                chunk = raw[pos + 4:pos + 8]
+                if chunk not in {b'IHDR', b'IDAT', b'IEND'}:
+                    issues.append((name, 'unreviewed PNG metadata or ancillary chunk'))
+                pos += size + 12
+            if pos != len(raw):
+                issues.append((name, 'malformed PNG or trailing bytes'))
+        continue
     try:
         content = raw.decode('utf-8')
     except UnicodeDecodeError:
@@ -62,4 +87,4 @@ if issues:
     for name, category in issues:
         print(f'BLOCK: {name}: {category}')
     sys.exit(1)
-print(f'PASS: {len(found)} allowlisted text files; no matches in configured privacy checks')
+print(f'PASS: {len(found)} allowlisted files, including {len(REVIEWED_PNG)} hash-locked reviewed PNGs; no configured privacy matches')

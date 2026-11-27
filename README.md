@@ -16,6 +16,7 @@ KOReader + SimpleUI, biblioteca de seis capas, metadados e coleções, leitura d
 - Wallpapers em escala de cinza e rotação pelo KOReader, sem serviço de fundo adicional.
 - ZenPM, catálogos OPDS, plugins opcionais e atalhos usando ações nativas.
 - Tailscale com identidade independente por aparelho e painel privado opcional.
+- Ferramentas de Wi-Fi, modo avião e reconexão com verificação real, sem copiar identidades.
 
 ## Comece aqui
 
@@ -25,9 +26,20 @@ KOReader + SimpleUI, biblioteca de seis capas, metadados e coleções, leitura d
 4. [Fluxo assistido por IA](docs/AI-WORKFLOW.md).
 5. [Rede privada e painel opcional](docs/NETWORK-AND-PANEL.md).
 6. [Validação e solução de problemas](docs/VALIDATION.md).
-7. [Privacidade e publicação](docs/PRIVACY.md).
+7. [Paridade, manutenção e atualização dos dois aparelhos](docs/PARITY-AND-MAINTENANCE.md).
+8. [Capturas reais e revisadas](docs/SCREENSHOTS.md).
+9. [Privacidade e publicação](docs/PRIVACY.md).
 
 Os [perfis JSON](profiles/) descrevem objetivos de configuração: **não são arquivos que o KOReader importe diretamente**. Ajuste pela interface e confirme os nomes das opções na sua versão. Os [exemplos Lua](examples/) são utilitários independentes, não patches prontos para sobrepor plugins.
+
+## Capturas reais
+
+Somente telas genéricas de catálogo; nada de biblioteca pessoal, contas ou rede privada.
+
+<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/opds-catalogs.png" width="300" alt="Tela real de catálogos OPDS públicos" /></a>
+<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/zenpm-catalog.png" width="300" alt="Tela real do catálogo ZenPM" /></a>
+
+[Veja também o ZenPM e os critérios de privacidade](docs/SCREENSHOTS.md).
 
 ## Projetos utilizados
 

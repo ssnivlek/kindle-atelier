@@ -8,7 +8,7 @@ Este repositório foi escrito do zero como documentação genérica. Não é um 
 - Identidades/estado Tailscale, IPs, nomes de dispositivos e topologia privada.
 - Seriais, identificadores de volume e configurações reais de Wi-Fi.
 - Endereços, localização, pessoas, nomes de livros de uma biblioteca particular ou histórico de leitura.
-- Backups, logs, screenshots de uso, bancos SQLite e sidecars reais.
+- Backups, logs, screenshots de uso pessoal, bancos SQLite e sidecars reais.
 - Livros, capas de terceiros, fontes e wallpapers temáticos sem licença de redistribuição.
 - Transcrições de conversa, arquivos de configuração de agentes e prompts com dados privados.
 
@@ -23,6 +23,10 @@ O nome do proprietário do repositório e os metadados públicos do GitHub são 
 5. Execute `tools/check_publication.py` e um scanner de segredos de sua escolha. Verificação automatizada é defesa adicional, não garantia absoluta.
 6. Não reutilize um histórico Git que já tenha incluído dados privados.
 
-O checker fornecido bloqueia arquivos não previstos, binários, emails, endereços IP literais, caminhos de usuário, chaves privadas e padrões comuns de tokens. Não procura segredos de contas reais nem acessa serviços. Não imprima valores encontrados: reporte apenas caminho e categoria.
+O checker fornecido bloqueia arquivos não previstos, binários não revisados, emails, endereços IP literais, caminhos de usuário, chaves privadas e padrões comuns de tokens. Não procura segredos de contas reais nem acessa serviços. Não imprima valores encontrados: reporte apenas caminho e categoria.
 
 A `.gitignore` é uma barreira auxiliar. Ela não remove arquivos já rastreados; confira sempre o conteúdo efetivo do commit.
+
+## Imagens públicas
+
+Somente dois PNGs genéricos estão explicitamente permitidos pelo verificador. São capturas reais das páginas de OPDS e ZenPM, revisadas visualmente e sem metadados textuais. O verificador exige hashes fixos: qualquer alteração exige nova revisão antes de atualizar a allowlist. Isso não substitui revisão humana da imagem. Nenhuma tela de biblioteca pessoal, rede ou painel foi incluída.

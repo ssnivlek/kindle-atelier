@@ -54,3 +54,13 @@ Confirme que cada **botão** abre o plugin, que a loja carrega seu catálogo e q
 ## 7. Encerrar a fase USB
 
 Finalize as cópias, sincronize e ejete com segurança. O modo de armazenamento USB impede parte dos testes de runtime. Só depois valide leitura, suspensão, capinha e rede privada usando o [checklist](VALIDATION.md).
+
+## 8. Menu de lançamento e manutenção
+
+Mantenha no KUAL somente entradas úteis e compatíveis: abrir KOReader, conectar rede privada quando configurada, backup local opcional e manutenção/MRInstaller. Os nomes são escolhas da interface, não funções que este repositório instala. Não remova os componentes do jailbreak ou de recuperação para simplificar o menu.
+
+Depois de iniciar, a operação cotidiana deve acontecer pelo KOReader/SimpleUI. O [guia de rede](NETWORK-AND-PANEL.md) explica como o fluxo de Wi-Fi, modo avião e reconexão usa o gerenciador nativo; o [guia de paridade](PARITY-AND-MAINTENANCE.md) explica a replicação segura entre modelos.
+
+## 9. Atualizar sem perder o resultado
+
+Registre versões e ajustes antes da atualização, preserve dados privados fora do checkout público e instale uma release compatível de cada componente. Revise patches locais contra a nova fonte: se a correção já existir upstream, remova o patch redundante. Teste novamente biblioteca plana, seis capas, leitura, coleções, lojas, capinha, saída/reabertura e rede. Nunca clone o backup autenticado de um aparelho no outro.

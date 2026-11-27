@@ -15,6 +15,10 @@
 - [ ] Wallpapers corretos aparecem em repouso.
 - [ ] Capinha fecha e acorda o leitor ao abrir, sem gesto extra quando assim configurado.
 - [ ] Rede privada reconecta e não compartilha identidade com outro aparelho.
+- [ ] Seletor mostra redes não salvas e abre/cancela senha no teclado nativo.
+- [ ] Modo avião exige confirmação antes de cortar o Wi-Fi.
+- [ ] Reconexão exige resposta real de peer, não só estado em cache.
+- [ ] Padrões compartilhados conservam tipos Lua e fontes presentes.
 - [ ] Painel, se instalado, distingue clima atual, previsão e dados desatualizados.
 
 ## Problemas conhecidos e correções conceituais
@@ -35,3 +39,7 @@ No KOReader, handlers de plugin podem ser tabelas com `__call`. Um teste restrit
 Para a capinha, habilitar o sensor não comprova que ela atua no ponto correto. Registre eventos locais de fechamento/abertura, confira o estado de energia e depois a tela. Se o evento e o retorno da interface ocorrerem, não “corrija” o sistema desabilitando suspensão. Teste também sem outros ímãs por perto. Não injete eventos de toque/power copiados de outro modelo.
 
 Não trate hashes, testes de unidade, capturas de backend ou mocks como prova de interação física. Registre de forma privada o que foi testado e deixe explícito o que continua pendente.
+
+## Comparação de dois modelos
+
+Use o [guia de paridade](PARITY-AND-MAINTENANCE.md) para separar ajustes compartilháveis de dados pessoais. Os [prints públicos](SCREENSHOTS.md) mostram somente catálogos genéricos: não são evidência de cada item deste checklist.

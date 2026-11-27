@@ -25,3 +25,7 @@ logs/
 credentials/
 tailscale.state
 settings.reader.lua
+
+# Only individually reviewed generic catalogue screenshots may be public.
+!assets/screenshots/opds-catalogs.png
+!assets/screenshots/zenpm-catalog.png
