@@ -1,0 +1,27 @@
+# Private/runtime content is never part of this documentation repository.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.db
+*.log
+*.epub
+*.cbz
+*.cbr
+*.kfx
+*.azw*
+*.mobi
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.sdr/
+**/__pycache__/
+private/
+backups/
+logs/
+credentials/
+tailscale.state
+settings.reader.lua

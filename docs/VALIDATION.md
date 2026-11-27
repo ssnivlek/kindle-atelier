@@ -1,0 +1,37 @@
+# Validação e diagnóstico
+
+## Checklist por aparelho
+
+- [ ] Modelo, firmware e pacote compatíveis identificados.
+- [ ] Somente uma instância principal do KOReader e um launcher ativos.
+- [ ] Biblioteca abre com seis capas, título/autor e indicadores de progresso.
+- [ ] Reiniciar e voltar de um livro não exibem a raiz de pastas técnicas.
+- [ ] Autores, séries e assuntos coerentes com os metadados.
+- [ ] Coleções abrem e os totais correspondem aos livros legíveis.
+- [ ] Wallpapers, assets de aplicativos e livros protegidos não aparecem na estante.
+- [ ] EPUB abre, vira página e conserva posição/anotações.
+- [ ] HQ usa página inteira e vira página sem exigir zoom constante.
+- [ ] OPDS abre o catálogo; ZenPM carrega uma lista real; jogos opcionais iniciam.
+- [ ] Wallpapers corretos aparecem em repouso.
+- [ ] Capinha fecha e acorda o leitor ao abrir, sem gesto extra quando assim configurado.
+- [ ] Rede privada reconecta e não compartilha identidade com outro aparelho.
+- [ ] Painel, se instalado, distingue clima atual, previsão e dados desatualizados.
+
+## Problemas conhecidos e correções conceituais
+
+| Sintoma | Verificação | Correção |
+|---|---|---|
+| Pastas `documents`, instaladores e screenshots como capas | Navegador voltou à raiz real | Entrar no modo biblioteca plana a cada novo gerenciador, não só uma vez |
+| Capas/autores faltam apesar de sidecars | Índice de informações antigo | Atualizar somente os registros/capas validados pelo mecanismo nativo |
+| Coleções não abrem | Campo de ordem ausente | API nativa e ordem numérica, sem reordenar escolhas existentes |
+| Botão diz indisponível mas plugin existe | Handler encapsulado pelo sandbox | Aceitar função ou objeto callable, preservando o sandbox |
+| Tela branca após reload | Mais de um launcher ou cleanup tardio | Encerrar leitor e wrapper anteriores por completo; iniciar uma instância |
+| USB retorna erro depois de reconectar | Montagem aponta para dispositivo antigo | Reidentificar e remontar o volume correto antes de escrever |
+| Clima funciona mas previsão não | API/caminho de previsão ou cache de erro | Validar resposta específica, invalidar falha e atualizar imagem |
+| Capinha parece não acordar | Sensor, evento nativo ou redraw | Confirmar cada etapa antes de mudar configuração |
+
+No KOReader, handlers de plugin podem ser tabelas com `__call`. Um teste restrito a `type(handler) == "function"` produz falso indisponível. O [exemplo Lua](../examples/callable_handler.lua) mostra a verificação sem remover a proteção do sandbox; adapte apenas se a versão instalada ainda apresentar o problema.
+
+Para a capinha, habilitar o sensor não comprova que ela atua no ponto correto. Registre eventos locais de fechamento/abertura, confira o estado de energia e depois a tela. Se o evento e o retorno da interface ocorrerem, não “corrija” o sistema desabilitando suspensão. Teste também sem outros ímãs por perto. Não injete eventos de toque/power copiados de outro modelo.
+
+Não trate hashes, testes de unidade, capturas de backend ou mocks como prova de interação física. Registre de forma privada o que foi testado e deixe explícito o que continua pendente.

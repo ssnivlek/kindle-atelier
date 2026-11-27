@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "kind": "declarative-reference-not-importable",
+  "model": "Paperwhite 4 (10th generation)",
+  "connector": "micro-usb",
+  "wallpaper": {
+    "width": 1072,
+    "height": 1448,
+    "mode": "grayscale",
+    "rotation": "native-koreader"
+  },
+  "library": {
+    "columns": 3,
+    "rows": 2,
+    "captions": "title_author",
+    "progress": true,
+    "home": "flat-readable-books",
+    "group_by": [
+      "author",
+      "verified_series",
+      "topic"
+    ],
+    "exclude_technical_and_native_only": true
+  },
+  "text_reading": {
+    "font_if_licensed_and_installed": "Readerly R",
+    "font_size": 23,
+    "line_spacing_percent": 110,
+    "margin_left": 30,
+    "margin_right": 30,
+    "margin_top": 15,
+    "margin_bottom": 15,
+    "preserve_per_book_overrides": true
+  },
+  "comics": {
+    "fit": "whole-page",
+    "reflow": false,
+    "auto_crop": false,
+    "separate_from_text_profile": true
+  },
+  "private_network": {
+    "identity_per_device": true,
+    "configuration_in_repository": false
+  }
+}
