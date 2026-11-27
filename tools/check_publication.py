@@ -20,8 +20,10 @@ EXPECTED = {
     'docs/PARITY-AND-MAINTENANCE.md', 'docs/SCREENSHOTS.md',
     'assets/screenshots/opds-catalogs.png',
     'assets/screenshots/zenpm-catalog.png',
+    'assets/screenshots/panel-remote.png',
 }
 REVIEWED_PNG = {
+    'assets/screenshots/panel-remote.png': '0d73a5ed8e195cf87b37c2b5fd58927e9f7e46f5fade5546411ca621121bdefe',
     'assets/screenshots/opds-catalogs.png': '473beac64bfa79b3f1403be1b165cc8f4052763b5f2dcdce77510e79ea40a2c2',
     'assets/screenshots/zenpm-catalog.png': '739d0c40c177bf4513c3dd61863408a87c4a0d2abb983b03852b14a34237ddbb',
 }

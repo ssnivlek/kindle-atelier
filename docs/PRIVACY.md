@@ -29,4 +29,4 @@ A `.gitignore` é uma barreira auxiliar. Ela não remove arquivos já rastreados
 
 ## Imagens públicas
 
-Somente dois PNGs genéricos estão explicitamente permitidos pelo verificador. São capturas reais das páginas de OPDS e ZenPM, revisadas visualmente e sem metadados textuais. O verificador exige hashes fixos: qualquer alteração exige nova revisão antes de atualizar a allowlist. Isso não substitui revisão humana da imagem. Nenhuma tela de biblioteca pessoal, rede ou painel foi incluída.
+Somente três PNGs revisados estão explicitamente permitidos pelo verificador. São capturas reais de OPDS, ZenPM e da página de navegação do painel, revisadas visualmente e sem metadados textuais. O painel exclui o rodapé de telemetria. O verificador exige hashes fixos: qualquer alteração exige nova revisão antes de atualizar a allowlist. Isso não substitui revisão humana da imagem. Nenhuma tela de biblioteca pessoal, rede, autenticação ou estados privados do painel foi incluída.

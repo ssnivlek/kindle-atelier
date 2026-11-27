@@ -34,12 +34,13 @@ Os [perfis JSON](profiles/) descrevem objetivos de configuração: **não são a
 
 ## Capturas reais
 
-Somente telas genéricas de catálogo; nada de biblioteca pessoal, contas ou rede privada.
+Telas reais de catálogos e painel, selecionadas sem biblioteca pessoal, contas, localização ou identificação de rede.
 
+<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/panel-remote.png" width="300" alt="Painel e-ink real em página de controle remoto sem telemetria privada" /></a>
 <a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/opds-catalogs.png" width="300" alt="Tela real de catálogos OPDS públicos" /></a>
 <a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/zenpm-catalog.png" width="300" alt="Tela real do catálogo ZenPM" /></a>
 
-[Veja também o ZenPM e os critérios de privacidade](docs/SCREENSHOTS.md).
+[Veja as telas em tamanho maior e os critérios de privacidade](docs/SCREENSHOTS.md).
 
 ## Projetos utilizados
 
