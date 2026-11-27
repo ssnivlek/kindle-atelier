@@ -2,11 +2,13 @@
 
 [English](README.md) · **Português (Brasil)**
 
-### Dois modelos. Uma experiência de leitura consistente. Dados pessoais separados.
+### Um estúdio de leitura de bolso. Um pequeno painel e-paper. Duas gerações de Kindle.
 
-Receita documentada para uma experiência consistente de leitura em dois modelos de Kindle: **Paperwhite 4 (10ª geração)** e **Kindle básico 2022 (11ª geração / KT5)**.
+Tem algo muito legal em dar novas funções cotidianas a uma tela e-ink. Abrir uma estante com seis capas grandes, explorar autores, entrar em um romance com leitura ajustada, virar uma HQ em página inteira e depois conferir clima e previsão de três dias — tudo no mesmo display.
 
-KOReader + SimpleUI, biblioteca de seis capas, metadados e coleções, leitura de HQs, wallpapers, plugins e acesso remoto privado. Há um caminho **manual, sem IA**, e outro **assistido por IA**.
+**O Kindle Atelier é a receita dessa experiência.** Reunimos Paperwhite 4 e básico 2022 em um fluxo consistente de KOReader + SimpleUI, com bibliotecas independentes, arte em rotação, ferramentas no leitor e um painel opcional de oito páginas. O interessante é como as peças se conectam: metadados viram navegação, capas viram estante e a reconexão verifica resposta real em vez de confiar em estado antigo.
+
+**Quer fazer igual? Comece pelo [roteiro completo, em ordem](docs/BUILD-THIS-SETUP.md).** Ele explica a base WinterBreak, hotfix e launcher, preparação USB, ajustes visuais exatos, perfis de leitura e testes. Dá para seguir manualmente ou executar as mesmas fases com um agente de IA.
 
 > Este é um guia com perfis declarativos e exemplos, não uma imagem de sistema nem um instalador universal. Nenhum backup, configuração privada ou binário de dispositivo é distribuído. O jailbreak é um pré-requisito separado e depende do modelo e firmware.
 
@@ -24,6 +26,8 @@ KOReader + SimpleUI, biblioteca de seis capas, metadados e coleções, leitura d
 
 ## Comece aqui
 
+**Comece pelo [roteiro completo para repetir o setup](docs/BUILD-THIS-SETUP.md).** Depois aprofunde cada área:
+
 1. [Compatibilidade dos dois modelos](docs/COMPATIBILITY.md).
 2. [Instalação e configuração manual](docs/MANUAL.md).
 3. [Biblioteca, capas e automação](docs/LIBRARY.md).
@@ -36,15 +40,31 @@ KOReader + SimpleUI, biblioteca de seis capas, metadados e coleções, leitura d
 
 Os [perfis JSON](profiles/) descrevem objetivos de configuração: **não são arquivos que o KOReader importe diretamente**. Ajuste pela interface e confirme os nomes das opções na sua versão. Os [exemplos Lua](examples/) são utilitários independentes, não patches prontos para sobrepor plugins.
 
-## Capturas reais
+## A experiência: início do painel e estante
 
-Telas reais de catálogos e painel, selecionadas sem biblioteca pessoal, contas, localização ou identificação de rede.
+<a href="docs/SCREENSHOTS.md"><img src="assets/demos/dashboard-home-demo.png" width="390" alt="Demonstração fictícia do início: clima, três previsões e navegação" /></a>
+<a href="docs/SCREENSHOTS.md"><img src="assets/demos/library-grid-demo.png" width="390" alt="Demonstração fictícia de seis capas com título, autor e progresso" /></a>
 
-<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/panel-remote.png" width="260" alt="Painel e-ink real em página de controle remoto sem telemetria privada" /></a>
-<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/opds-catalogs.png" width="260" alt="Tela real de catálogos OPDS públicos" /></a>
-<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/zenpm-catalog.png" width="260" alt="Tela real do catálogo ZenPM" /></a>
+**Essas duas imagens são demonstrações reproduzíveis de layout, não prints nem leituras reais.** Local, medidas, títulos, autores e progresso são fictícios; o rodapé avisa DEMO. Assim mostramos a composição do início e da estante sem exportar biblioteca ou telemetria de ninguém. O [gerador original](examples/render_demos.py) está incluído; a fonte pode diferir da instalada no aparelho.
 
-[Veja as telas em tamanho maior e os critérios de privacidade](docs/SCREENSHOTS.md).
+O painel funcional de referência tem oito páginas: **início, ar, ventilação/luz, timers, TV, controle, teclado e sistema**. Clima atual e previsão têm fontes/fluxos distintos. O backend privado não é distribuído; o [guia](docs/NETWORK-AND-PANEL.md) explica a arquitetura e essa fronteira.
+
+### Prints reais dos aparelhos
+
+<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/panel-remote.png" width="245" alt="Página real de controle remoto capturada no Kindle" /></a>
+<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/opds-catalogs.png" width="245" alt="Tela real de catálogos OPDS públicos" /></a>
+<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/zenpm-catalog.png" width="245" alt="Tela real do catálogo e menu ZenPM" /></a>
+
+[Imagens grandes, origem e revisão de privacidade](docs/SCREENSHOTS.md). Os três prints acima são reais; as duas imagens de destaque são demonstrações. Não há conta, localização, lista pessoal de livros ou identificador de rede publicado. O painel é uma adaptação local independente, não produto oficial TRMNL.
+
+## Os detalhes que fecham a experiência
+
+- **Uma estante com cara de estante:** seis capas legíveis, legendas, navegação por autor/série/assunto e progresso visível, sem despejar a raiz do armazenamento na tela.
+- **Duas leituras, dois perfis:** EPUB com espaçamento cuidado e HQ de página inteira, preservando posição e anotações de cada livro.
+- **Um início que dá vontade de deixar aberto:** clima, cartões de previsão, resumos do ambiente e navegação por oito páginas do painel.
+- **Ferramentas à mão:** lojas, jogos opcionais, escolha de Wi-Fi/senha, modo avião confirmado e reconexão que exige resposta real.
+- **Arte e capinha:** rotação de wallpapers em cinza, retomada magnética e saída/reabertura conferidas nos leitores de referência.
+- **Processo repetível:** preparo por modelo, mudanças pequenas, APIs nativas e testes no aparelho. [Siga cada fase](docs/BUILD-THIS-SETUP.md).
 
 ## Open source e agradecimentos
 

@@ -17,7 +17,7 @@ Matching pixel dimensions do not imply matching hardware. Touch controllers, mag
 
 1. Identify model and firmware using the Kindle interface and the jailbreak project's compatibility guide.
 2. Confirm that jailbreak and KUAL already work. This repository does not bypass unsupported models or firmware.
-3. Read the [KOReader Kindle installation instructions](https://github.com/koreader/koreader/wiki/Installation-on-Kindle). Choose the package for **your firmware and ABI**, not just the model name.
+3. Read the [KOReader Kindle installation instructions](https://github.com/koreader/koreader/wiki/Installation-on-Kindle-devices). Choose the package for **your firmware and ABI**, not just the model name.
 4. Make a private local backup of books, sidecars, settings, annotations and extensions before replacing an installation.
 5. Check storage and battery. USB-C alone does not guarantee a particular transfer speed.
 
@@ -26,3 +26,7 @@ The reference setup used the KOReader `kindlehf` package with compatible firmwar
 ## What may be shared
 
 Share **presentation preferences**, compatible plugin choices, organization policies and appropriately licensed fonts. Keep each device's books, annotations, progress, service credentials, Tailscale identity and private dashboard configuration separate.
+
+## Jailbreak in the reference setup
+
+Both models were already jailbroken using **WinterBreak**, confirmed in private developer-key records. Those logs are not published. WinterBreak, Hotfix, KUAL and KOReader are separate layers. Use the [complete walkthrough](BUILD-THIS-SETUP.md) to understand the sequence and repeat only the path compatible with your own firmware.

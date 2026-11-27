@@ -19,8 +19,10 @@ python3 tools/validate_profiles.py
 git diff --check
 ```
 
-Use um scanner de segredos nos arquivos e no histórico antes da publicação. Só são permitidos os três PNGs genéricos revisados e fixados por hash. Um novo print exige revisão visual de privacidade/direitos e inclusão explícita na allowlist; não publique uma tela pessoal para pedir censura depois.
+Use um scanner de segredos nos arquivos e no histórico antes da publicação. Só são permitidos cinco PNGs revisados e fixados por hash: três capturas reais e duas demonstrações fictícias identificadas. Um novo print exige revisão visual de privacidade/direitos e inclusão explícita na allowlist; não publique uma tela pessoal para pedir censura depois.
 
 Issues devem conter reprodução genérica, versões e a fonte pública relevante — nunca endpoints privados, links de autenticação ou tokens. Se credenciais forem commitadas por engano, interrompa a publicação, revogue-as pelo serviço correspondente e limpe o histórico antes de continuar; não cole os valores em uma issue.
 
 Contribuições originais seguem a [licença MIT](LICENSE), sem substituir direitos upstream. Preserve os [agradecimentos](ACKNOWLEDGMENTS.pt-BR.md).
+
+Também são permitidas duas demonstrações de layout geradas apenas com dados fictícios, identificadas como DEMO e fixadas por hash. Não devem ser descritas como prints reais. O gerador público não lê arquivos de aparelho, credenciais ou telemetria.

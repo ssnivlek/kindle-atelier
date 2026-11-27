@@ -32,6 +32,8 @@ The checker blocks unexpected files, unreviewed binary content, email addresses,
 
 ## Public images
 
-Only three reviewed PNGs are explicitly allowed: real OPDS, ZenPM and generic dashboard-navigation screens, visually reviewed and without textual metadata. The panel excludes its telemetry footer. The checker locks each image by hash: changing an image requires a new visual review before updating the allowlist. This does not replace human review.
+The checker permits three real captures and two labeled fictional demonstrations. The captures are OPDS, ZenPM and generic dashboard-navigation screens, visually reviewed and without textual metadata. The panel excludes its telemetry footer. The checker locks each image by hash: changing an image requires a new visual review before updating the allowlist. This does not replace human review.
 
 No personal-library, Wi-Fi, authentication or private-state dashboard screens are included. The [screenshots guide](SCREENSHOTS.md) explains what each capture does and does not show.
+
+Two additional layout demonstrations use only fictional data, are marked DEMO and are hash-locked. They must not be described as real screenshots. The public renderer does not read device files, credentials or telemetry.

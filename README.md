@@ -2,9 +2,13 @@
 
 **English** · [Português (Brasil)](README.pt-BR.md)
 
-### Two Kindle models. One consistent reading experience. Separate personal data.
+### A pocket reading studio. A tiny e-paper dashboard. Two Kindle generations.
 
-A documented setup for **Kindle Paperwhite 4 (10th generation)** and **Kindle Basic 2022 (11th generation / KT5)**, using KOReader and SimpleUI. Follow the **manual route without AI**, or use the **AI-assisted workflow** with the same checks.
+There is something delightful about giving an e-ink screen a whole new set of everyday jobs. Open a bookshelf with six generous covers, browse by author, settle into a carefully tuned novel, turn a full-page comic, then bring up weather and a three-day forecast—all on the same quiet display.
+
+**Kindle Atelier is the recipe behind that experience.** We brought a Paperwhite 4 and a Basic 2022 to a consistent KOReader + SimpleUI workflow, with independent libraries, rotating artwork, in-reader tools and an optional eight-page dashboard. The interesting part is how the pieces fit together: metadata becomes navigation, covers become a proper shelf, and a reconnect button checks a real connection instead of trusting stale state.
+
+**Want to build it? Start with the [complete, ordered walkthrough](docs/en/BUILD-THIS-SETUP.md).** It explains the WinterBreak foundation, hotfix/launcher layers, USB preparation, exact presentation targets, reading profiles and validation. Choose the manual route or use the same phases with an AI agent.
 
 > Documentation, declarative profiles and small examples—not a firmware image or universal installer. Jailbreak and KUAL are separate, model/firmware-dependent prerequisites. No device backups, authenticated settings or private backend are distributed.
 
@@ -19,20 +23,37 @@ A documented setup for **Kindle Paperwhite 4 (10th generation)** and **Kindle Ba
 
 Keep each reader's books, annotations, reading position, accounts, network identity and wallpapers independent. Match the experience, **not the owner's data**.
 
-## Real interface screenshots
+## The experience: home dashboard and bookshelf
 
-Selected public catalog and navigation pages only: no personal library, accounts, location or network identifiers. The dashboard capture excludes its telemetry footer.
+<a href="docs/en/SCREENSHOTS.md"><img src="assets/demos/dashboard-home-demo.png" width="390" alt="Fictional demo of the home dashboard: current weather, three forecast cards and navigation" /></a>
+<a href="docs/en/SCREENSHOTS.md"><img src="assets/demos/library-grid-demo.png" width="390" alt="Fictional demo of a six-cover bookshelf with title, author and progress" /></a>
 
-<a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/panel-remote.png" width="260" alt="Real e-ink dashboard remote-navigation page, without private telemetry" /></a>
-<a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/opds-catalogs.png" width="260" alt="Native OPDS public catalog screen" /></a>
-<a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/zenpm-catalog.png" width="260" alt="Real ZenPM catalog and operations menu" /></a>
+**These two images are reproducible layout demonstrations, not screenshots or live readings.** Every location, measurement, title, author and progress value is fictional; the footer says DEMO. They show the home-screen composition and bookshelf concept without exporting anyone's library or telemetry. The [original renderer](examples/render_demos.py) is included; the font may differ from the device's installed font.
 
-[Full-size screenshots and privacy review](docs/en/SCREENSHOTS.md). These are real interface captures, not AI mockups. The local dashboard is inspired by e-ink dashboards; it is not an official TRMNL client.
+The working reference dashboard has eight pages: **overview, climate, fan/light, timers, TV, remote, keypad and system**. Current weather and forecast are separate data paths. The private backend itself is not distributed; the [guide](docs/en/NETWORK-AND-PANEL.md) explains its boundary and architecture.
+
+### Real device captures
+
+<a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/panel-remote.png" width="245" alt="Real remote-navigation page captured on a Kindle" /></a>
+<a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/opds-catalogs.png" width="245" alt="Real native OPDS public catalog screen" /></a>
+<a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/zenpm-catalog.png" width="245" alt="Real ZenPM catalog and operations menu" /></a>
+
+[Full-size images, provenance and privacy review](docs/en/SCREENSHOTS.md). The three captures above are real; the two hero images are demos. No account, location, personal book list or network identifier is published. This is an independent local dashboard adaptation, not an official TRMNL product.
+
+## The finishing touches
+
+- **A shelf that feels like a shelf:** six readable covers, captions, author/series/subject navigation and visible progress—not a storage-root directory dump.
+- **Two kinds of reading, two profiles:** carefully spaced EPUB text and whole-page comics, with each book's position and annotations preserved.
+- **A home screen worth keeping open:** current weather, forecast cards, indoor summaries and touch navigation to eight dashboard pages.
+- **Useful tools within reach:** stores, optional games, Wi-Fi/password selection, confirmed airplane-mode changes and real-connectivity reconnect checks.
+- **Artwork and wake behavior:** grayscale wallpaper rotation, magnetic-cover resume and normal exit/reopen checked on the reference readers.
+- **A repeatable process:** model-aware preparation, small reversible changes, native APIs and real-device validation. [Walk through every phase](docs/en/BUILD-THIS-SETUP.md).
 
 ## Choose your guide
 
 | Topic | English | Português (Brasil) |
 |---|---|---|
+| **Complete ordered build, from prerequisites to final checks** | [**Build this setup**](docs/en/BUILD-THIS-SETUP.md) | [**Como repetir o setup**](docs/BUILD-THIS-SETUP.md) |
 | Supported models and prerequisites | [Compatibility](docs/en/COMPATIBILITY.md) | [Compatibilidade](docs/COMPATIBILITY.md) |
 | USB preparation and complete manual setup | [Manual setup](docs/en/MANUAL.md) | [Configuração manual](docs/MANUAL.md) |
 | Books, covers, metadata and automation | [Library](docs/en/LIBRARY.md) | [Biblioteca](docs/LIBRARY.md) |
@@ -74,6 +95,6 @@ python3 tools/check_publication.py
 python3 tools/validate_profiles.py
 ```
 
-The publication checker uses an explicit file allowlist and locks the three reviewed PNGs by hash. Review actual content and Git history too; automated checks are not a guarantee.
+The publication checker uses an explicit file allowlist and locks the five reviewed PNGs by hash (three captures and two labeled demos). Review actual content and Git history too; automated checks are not a guarantee.
 
 Original documentation and examples: [MIT License](LICENSE). Upstream projects and their assets retain their own licenses. This project is not affiliated with Amazon or the upstream projects.

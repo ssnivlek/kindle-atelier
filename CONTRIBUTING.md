@@ -19,8 +19,10 @@ python3 tools/validate_profiles.py
 git diff --check
 ```
 
-Use a secret scanner on both working files and Git history before public submission. Only the three reviewed, hash-locked generic PNGs are allowed. A new screenshot needs a separate visual privacy/rights review and an explicit allowlist change; do not publish a personal screenshot and ask reviewers to redact it afterward.
+Use a secret scanner on both working files and Git history before public submission. Only the five reviewed, hash-locked PNGs are allowed: three real captures and two labeled fictional demonstrations. A new screenshot needs a separate visual privacy/rights review and an explicit allowlist change; do not publish a personal screenshot and ask reviewers to redact it afterward.
 
 Issues must contain generic reproduction steps, versions and the relevant public source link—not private endpoints, authentication links or tokens. If credentials were accidentally committed, stop publication, revoke them through the relevant service and clean the affected history before resuming; do not paste their values into an issue.
 
 Original contributions are made under the [MIT License](LICENSE); this does not override upstream rights. Preserve the [acknowledgments](ACKNOWLEDGMENTS.md).
+
+Two additional layout demonstrations use only fictional data, are marked DEMO and are hash-locked. They must not be described as real screenshots. The public renderer does not read device files, credentials or telemetry.

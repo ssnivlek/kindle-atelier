@@ -30,3 +30,7 @@ settings.reader.lua
 !assets/screenshots/opds-catalogs.png
 !assets/screenshots/zenpm-catalog.png
 !assets/screenshots/panel-remote.png
+
+# Reviewed, clearly fictional UI demonstrations generated from original code.
+!assets/demos/dashboard-home-demo.png
+!assets/demos/library-grid-demo.png

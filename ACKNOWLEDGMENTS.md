@@ -52,3 +52,9 @@ This list records public technical sources and examples, **not a personal invent
 ## Keep the chain of credit
 
 When contributing, identify the original source of any borrowed code or design, retain its notices and state what you changed. Link the original project rather than substituting an unverified mirror. If a direct dependency or attribution is missing, submit a focused correction with its canonical source and license. Never attach private configuration to demonstrate provenance.
+
+## Jailbreak and persistence sources
+
+Special thanks to [Hackerdude and WinterBreak contributors](https://github.com/KindleModding/WinterBreak), including the maintainers/testers credited by the [original guide](https://kindlemodding.org/jailbreaking/WinterBreak/), and [KindleModding Hotfix](https://github.com/KindleModding/Hotfix), based on NiLuJe's work. These are upstream foundations, not code authored by Kindle Atelier.
+
+The offline demonstration renderer uses a locally installed Unicode font, such as [Noto Sans](https://github.com/notofonts/latin-greek-cyrillic) or [DejaVu](https://dejavu-fonts.github.io/). Font binaries are not distributed.

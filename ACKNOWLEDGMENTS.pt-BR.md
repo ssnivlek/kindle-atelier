@@ -52,3 +52,9 @@ A lista registra fontes técnicas públicas e exemplos, **não um inventário pe
 ## Preserve a cadeia de créditos
 
 Ao contribuir, identifique a fonte original de código ou design emprestado, mantenha seus avisos e diga o que mudou. Prefira o projeto original a um espelho não verificado. Se faltar dependência direta ou atribuição, envie uma correção pontual com fonte canônica e licença. Nunca anexe configurações privadas como prova de origem.
+
+## Fontes de jailbreak e persistência
+
+Agradecimento especial a [Hackerdude e colaboradores do WinterBreak](https://github.com/KindleModding/WinterBreak), incluindo mantenedores/testadores creditados no [guia original](https://kindlemodding.org/jailbreaking/WinterBreak/), e ao [KindleModding Hotfix](https://github.com/KindleModding/Hotfix), baseado no trabalho de NiLuJe. São bases upstream, não código criado pelo Kindle Atelier.
+
+O gerador de demonstrações usa fonte Unicode instalada localmente, como [Noto Sans](https://github.com/notofonts/latin-greek-cyrillic) ou [DejaVu](https://dejavu-fonts.github.io/). Os binários das fontes não são distribuídos.
