@@ -1,5 +1,8 @@
 # Validação e diagnóstico
 
+[English](en/VALIDATION.md) · **Português (Brasil)** · [Início](../README.pt-BR.md)
+
+
 ## Checklist por aparelho
 
 - [ ] Modelo, firmware e pacote compatíveis identificados.
@@ -33,6 +36,9 @@
 | USB retorna erro depois de reconectar | Montagem aponta para dispositivo antigo | Reidentificar e remontar o volume correto antes de escrever |
 | Clima funciona mas previsão não | API/caminho de previsão ou cache de erro | Validar resposta específica, invalidar falha e atualizar imagem |
 | Capinha parece não acordar | Sensor, evento nativo ou redraw | Confirmar cada etapa antes de mudar configuração |
+| Só aparece a rede Wi-Fi atual | Atalho do perfil conectado | Forçar varredura somente na escolha explícita de rede |
+| Reconexão diz conectado sem resposta | Estado em cache confundido com conectividade | Exigir sondagem real de peer com timeout |
+| Rodapé difere apesar de JSON igual | Chaves string no lugar de índices numéricos | Preservar tipos Lua e conferir a estrutura nativa |
 
 No KOReader, handlers de plugin podem ser tabelas com `__call`. Um teste restrito a `type(handler) == "function"` produz falso indisponível. O [exemplo Lua](../examples/callable_handler.lua) mostra a verificação sem remover a proteção do sandbox; adapte apenas se a versão instalada ainda apresentar o problema.
 

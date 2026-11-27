@@ -1,0 +1,30 @@
+# Real screenshots, without private data
+
+**English** · [Português (Brasil)](../SCREENSHOTS.md) · [Home](../../README.md)
+
+
+These captures came from the Kindle Basic 2022 interface during setup. They are not mockups or AI-generated images. They show generic catalog pages and dashboard navigation, not a personal library, network identities, accounts, endpoints or authenticated configuration. Selection is deliberately limited for privacy.
+
+Catalog captures are full-frame. The panel capture records the first 1340 vertical pixels, excluding the telemetry footer. Pixels inside the captured areas were not retouched. The PNGs contain no textual PNG/EXIF metadata. Time and item counts may change. A screenshot proves the page shown at that moment, not future availability of every listed service.
+
+## OPDS catalogs
+
+![Native OPDS public catalog page](../../assets/screenshots/opds-catalogs.png)
+
+KOReader's native OPDS start page, opened through the UI shortcut. Listed sources are catalog options; verify each work's licensing and availability at its source.
+
+## ZenPM
+
+![Real ZenPM catalog and operations menu](../../assets/screenshots/zenpm-catalog.png)
+
+A loaded catalog with reload, sources and settings actions. Version numbers inside package cards refer to those packages, not the manager itself.
+
+No Wi-Fi lists, authentication screens, private dashboard states, library or history are published. Future library demonstrations should use a separate demo installation with public-domain books and no personal accounts.
+
+## TRMNL-inspired e-ink dashboard
+
+![Real e-ink dashboard remote-navigation page](../../assets/screenshots/panel-remote.png)
+
+A real navigation-page capture on Kindle Basic 2022. The battery/signal footer is outside the captured region. Only generic commands are visible: no location, equipment states, network name, service address, device identifier or credential. The manufacturer label is generic implementation text, without a model or individual identifier. No equipment command was executed for this capture; only page navigation.
+
+This is a local implementation inspired by e-ink dashboards, not an official TRMNL product/client. The capture demonstrates appearance; the private backend, authenticated settings and live data are not distributed. See [architecture and networking](NETWORK-AND-PANEL.md).

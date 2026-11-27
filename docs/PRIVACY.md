@@ -1,5 +1,8 @@
 # Privacidade e publicação
 
+[English](en/PRIVACY.md) · **Português (Brasil)** · [Início](../README.pt-BR.md)
+
+
 Este repositório foi escrito do zero como documentação genérica. Não é um export dos aparelhos ou do ambiente onde a configuração foi realizada.
 
 ## Fora do repositório

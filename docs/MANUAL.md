@@ -1,5 +1,8 @@
 # Configuração manual, sem IA
 
+[English](en/MANUAL.md) · **Português (Brasil)** · [Início](../README.pt-BR.md)
+
+
 As etapas abaixo podem ser executadas pelo gerenciador de arquivos do computador e pelos menus do Kindle. Nomes de menus podem variar conforme a versão; use o manual do plugin quando diferirem.
 
 ## 1. Preparar pelo USB

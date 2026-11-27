@@ -1,5 +1,8 @@
 # Capturas reais, sem dados privados
 
+[English](en/SCREENSHOTS.md) · **Português (Brasil)** · [Início](../README.pt-BR.md)
+
+
 Estas capturas vieram da interface do Kindle básico 2022 durante a configuração. Não são mockups nem imagens geradas por IA. Mostram páginas genéricas de catálogo e uma página de navegação do painel; não mostram a biblioteca pessoal, redes, contas, dispositivos, endpoints ou configurações autenticadas. A seleção é deliberadamente limitada para preservar a privacidade.
 
 Os catálogos são capturas integrais; o painel é uma captura parcial dos primeiros 1340 pixels de altura, excluindo o rodapé de telemetria. Nenhum pixel dentro das áreas capturadas foi retocado. Não contêm metadados textuais PNG/EXIF. Horário e número de itens podem mudar. Uma captura comprova a página exibida naquele momento, não a disponibilidade futura de todo serviço listado.

@@ -1,5 +1,8 @@
 # Dois aparelhos iguais, sem clonar pessoas
 
+[English](en/PARITY-AND-MAINTENANCE.md) · **Português (Brasil)** · [Início](../README.pt-BR.md)
+
+
 Objetivo: compartilhar apresentação e padrões de leitura, **não** compartilhar contas, histórico ou identidade de rede. Modelos diferentes continuam precisando de pacotes e caminhos de hardware próprios.
 
 ## Matriz de sincronização

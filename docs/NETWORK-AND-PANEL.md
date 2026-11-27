@@ -1,5 +1,8 @@
 # Rede privada e painel opcional
 
+[English](en/NETWORK-AND-PANEL.md) · **Português (Brasil)** · [Início](../README.pt-BR.md)
+
+
 ## Tailscale por aparelho
 
 Use a [extensão KUAL](https://github.com/mitanshu7/tailscale_kual) conforme sua documentação e confirme que o binário escolhido funciona no kernel/ABI reais. A versão de Go usada para compilar um cliente pode elevar o requisito mínimo de kernel. Não conclua compatibilidade só porque um ZIP foi copiado.

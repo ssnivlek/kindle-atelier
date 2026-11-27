@@ -1,5 +1,8 @@
 # Biblioteca, capas e automação
 
+[English](en/LIBRARY.md) · **Português (Brasil)** · [Início](../README.pt-BR.md)
+
+
 ## Separar armazenamento de apresentação
 
 Uma biblioteca deve mostrar livros, não todos os arquivos do dispositivo. O navegador pode manter pastas técnicas fisicamente presentes e **ocultá-las da estante**.

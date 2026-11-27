@@ -1,5 +1,8 @@
 # Mesmo resultado com assistência de IA
 
+[English](en/AI-WORKFLOW.md) · **Português (Brasil)** · [Início](../README.pt-BR.md)
+
+
 A IA auxilia inventário, comparação de preferências e validação. Não substitui compatibilidade do dispositivo nem um teste físico. O [caminho manual](MANUAL.md) continua disponível e não exige conta de IA.
 
 ## Preparação privada

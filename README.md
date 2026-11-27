@@ -1,72 +1,79 @@
-# Kindle Dual Setup
+# Kindle Atelier
 
-Receita documentada para uma experiência consistente de leitura em dois modelos de Kindle: **Paperwhite 4 (10ª geração)** e **Kindle básico 2022 (11ª geração / KT5)**.
+**English** · [Português (Brasil)](README.pt-BR.md)
 
-KOReader + SimpleUI, biblioteca de seis capas, metadados e coleções, leitura de HQs, wallpapers, plugins e acesso remoto privado. Há um caminho **manual, sem IA**, e outro **assistido por IA**.
+### Two Kindle models. One consistent reading experience. Separate personal data.
 
-> Este é um guia com perfis declarativos e exemplos, não uma imagem de sistema nem um instalador universal. Nenhum backup, configuração privada ou binário de dispositivo é distribuído. O jailbreak é um pré-requisito separado e depende do modelo e firmware.
+A documented setup for **Kindle Paperwhite 4 (10th generation)** and **Kindle Basic 2022 (11th generation / KT5)**, using KOReader and SimpleUI. Follow the **manual route without AI**, or use the **AI-assisted workflow** with the same checks.
 
-## O resultado
+> Documentation, declarative profiles and small examples—not a firmware image or universal installer. Jailbreak and KUAL are separate, model/firmware-dependent prerequisites. No device backups, authenticated settings or private backend are distributed.
 
-- Grade **3 colunas × 2 linhas**, com capa, título, autor e progresso.
-- Biblioteca plana de livros; pastas de aplicativos, wallpapers e arquivos exclusivos do leitor Amazon ficam fora dessa visualização.
-- Navegação por autores, séries verificadas, assuntos e coleções.
-- Preferências de texto consistentes entre aparelhos, sem compartilhar histórico ou posição de leitura.
-- Perfil separado para HQs, com página inteira e sem recorte automático destrutivo.
-- Wallpapers em escala de cinza e rotação pelo KOReader, sem serviço de fundo adicional.
-- ZenPM, catálogos OPDS, plugins opcionais e atalhos usando ações nativas.
-- Tailscale com identidade independente por aparelho e painel privado opcional.
-- Ferramentas de Wi-Fi, modo avião e reconexão com verificação real, sem copiar identidades.
+## At a glance
 
-## Comece aqui
+| Reading | Organization | Tools |
+|---|---|---|
+| Six covers: **3 columns × 2 rows** | Flat, readable-books-only library | ZenPM and native OPDS catalogs |
+| Title, author and reading progress | Authors, verified series and subjects | Optional games and compatible plugins |
+| Shared text-reading defaults | Real covers and targeted indexing | Native Wi-Fi selection and airplane mode |
+| Separate whole-page comics profile | Technical folders and native-only books excluded | Optional private-network reconnect and dashboard |
 
-1. [Compatibilidade dos dois modelos](docs/COMPATIBILITY.md).
-2. [Instalação e configuração manual](docs/MANUAL.md).
-3. [Biblioteca, capas e automação](docs/LIBRARY.md).
-4. [Fluxo assistido por IA](docs/AI-WORKFLOW.md).
-5. [Rede privada e painel opcional](docs/NETWORK-AND-PANEL.md).
-6. [Validação e solução de problemas](docs/VALIDATION.md).
-7. [Paridade, manutenção e atualização dos dois aparelhos](docs/PARITY-AND-MAINTENANCE.md).
-8. [Capturas reais e revisadas](docs/SCREENSHOTS.md).
-9. [Privacidade e publicação](docs/PRIVACY.md).
+Keep each reader's books, annotations, reading position, accounts, network identity and wallpapers independent. Match the experience, **not the owner's data**.
 
-Os [perfis JSON](profiles/) descrevem objetivos de configuração: **não são arquivos que o KOReader importe diretamente**. Ajuste pela interface e confirme os nomes das opções na sua versão. Os [exemplos Lua](examples/) são utilitários independentes, não patches prontos para sobrepor plugins.
+## Real interface screenshots
 
-## Capturas reais
+Selected public catalog and navigation pages only: no personal library, accounts, location or network identifiers. The dashboard capture excludes its telemetry footer.
 
-Telas reais de catálogos e painel, selecionadas sem biblioteca pessoal, contas, localização ou identificação de rede.
+<a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/panel-remote.png" width="260" alt="Real e-ink dashboard remote-navigation page, without private telemetry" /></a>
+<a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/opds-catalogs.png" width="260" alt="Native OPDS public catalog screen" /></a>
+<a href="docs/en/SCREENSHOTS.md"><img src="assets/screenshots/zenpm-catalog.png" width="260" alt="Real ZenPM catalog and operations menu" /></a>
 
-<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/panel-remote.png" width="300" alt="Painel e-ink real em página de controle remoto sem telemetria privada" /></a>
-<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/opds-catalogs.png" width="300" alt="Tela real de catálogos OPDS públicos" /></a>
-<a href="docs/SCREENSHOTS.md"><img src="assets/screenshots/zenpm-catalog.png" width="300" alt="Tela real do catálogo ZenPM" /></a>
+[Full-size screenshots and privacy review](docs/en/SCREENSHOTS.md). These are real interface captures, not AI mockups. The local dashboard is inspired by e-ink dashboards; it is not an official TRMNL client.
 
-[Veja as telas em tamanho maior e os critérios de privacidade](docs/SCREENSHOTS.md).
+## Choose your guide
 
-## Projetos utilizados
+| Topic | English | Português (Brasil) |
+|---|---|---|
+| Supported models and prerequisites | [Compatibility](docs/en/COMPATIBILITY.md) | [Compatibilidade](docs/COMPATIBILITY.md) |
+| USB preparation and complete manual setup | [Manual setup](docs/en/MANUAL.md) | [Configuração manual](docs/MANUAL.md) |
+| Books, covers, metadata and automation | [Library](docs/en/LIBRARY.md) | [Biblioteca](docs/LIBRARY.md) |
+| Doing the same work with an AI agent | [AI workflow](docs/en/AI-WORKFLOW.md) | [Fluxo com IA](docs/AI-WORKFLOW.md) |
+| Wi-Fi, airplane mode, private network and dashboard | [Network and panel](docs/en/NETWORK-AND-PANEL.md) | [Rede e painel](docs/NETWORK-AND-PANEL.md) |
+| Matching two readers and maintaining them | [Parity and maintenance](docs/en/PARITY-AND-MAINTENANCE.md) | [Paridade e manutenção](docs/PARITY-AND-MAINTENANCE.md) |
+| Runtime checks and troubleshooting | [Validation](docs/en/VALIDATION.md) | [Validação](docs/VALIDATION.md) |
+| Reviewed interface captures | [Screenshots](docs/en/SCREENSHOTS.md) | [Capturas de tela](docs/SCREENSHOTS.md) |
+| What must never be published | [Privacy](docs/en/PRIVACY.md) | [Privacidade](docs/PRIVACY.md) |
 
-Prefira versões oficiais compatíveis em vez de redistribuições de backups:
+The [JSON profiles](profiles/) describe configuration targets; **KOReader does not import them directly**. Configure options through the UI and verify their names in your installed release. The [examples](examples/) are standalone utilities, not ready-to-overlay plugin patches.
 
-- [KOReader e instalação](https://github.com/koreader/koreader) / [manual](https://koreader.rocks/user_guide/).
+## Open source and acknowledgments
+
+Original documentation and examples are **MIT-licensed**. [Contributions are welcome](CONTRIBUTING.md). Full [acknowledgments and original sources](ACKNOWLEDGMENTS.md) preserve upstream authorship and licensing.
+
+## Upstream projects
+
+Use compatible official releases rather than redistributing device backups:
+
+- [KOReader](https://github.com/koreader/koreader) and its [user guide](https://koreader.rocks/user_guide/).
 - [SimpleUI](https://github.com/doctorhetfield-cmd/simpleui.koplugin).
 - [ZenPM](https://github.com/xZenLabs/zen-pm).
-- [Kindle Modding Wiki](https://kindlemodding.org/) para identificar suporte de jailbreak e KUAL.
-- [Extensão Tailscale para KUAL](https://github.com/mitanshu7/tailscale_kual) e [documentação oficial Tailscale](https://tailscale.com/kb/).
+- [Kindle Modding Wiki](https://kindlemodding.org/) for jailbreak and KUAL compatibility.
+- [Tailscale KUAL extension](https://github.com/mitanshu7/tailscale_kual) and [official Tailscale documentation](https://tailscale.com/kb/).
 
-As instruções locais resumem decisões de configuração; projetos externos e suas licenças continuam sendo dos respectivos autores. Não há vínculo com Amazon ou com esses projetos.
+## Scope and limits
 
-## Estado e limites
+Reference versions: **KOReader 2026.07.1 · SimpleUI 3.1.0 · ZenPM 1.7.3**. These identify the documented setup, not the latest available releases. Check current releases and compatibility before installation.
 
-Referência de software desta receita: KOReader **2026.07.1**, SimpleUI **3.1.0**, ZenPM **1.7.3**. Não são uma declaração de “última versão”. Antes de instalar, consulte as releases e a compatibilidade atual.
+The reference setup was exercised on both models. The generic files here pass local format/example checks; they do not replace testing on your reader. No books, commercial covers, fonts, themed wallpapers, private-network state or personal-library screenshots are included. The optional dashboard's authenticated backend is intentionally not shipped.
 
-A configuração de referência foi exercitada nos dois modelos. Os arquivos genéricos deste repositório passaram por verificações locais de formato e exemplos; não substituem validação no seu aparelho. Não há livros, capas comerciais, fontes, wallpapers temáticos ou screenshots de bibliotecas pessoais neste repositório.
+## Local checks
 
-## Verificações locais
-
-Requer Python 3; não instala dependências e não acessa a rede:
+Python 3 only; no dependencies are installed and these commands do not access the network:
 
 ```sh
 python3 tools/check_publication.py
 python3 tools/validate_profiles.py
 ```
 
-Licença do material original deste repositório: [MIT](LICENSE). Não se aplica aos projetos externos.
+The publication checker uses an explicit file allowlist and locks the three reviewed PNGs by hash. Review actual content and Git history too; automated checks are not a guarantee.
+
+Original documentation and examples: [MIT License](LICENSE). Upstream projects and their assets retain their own licenses. This project is not affiliated with Amazon or the upstream projects.

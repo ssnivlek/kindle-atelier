@@ -10,7 +10,9 @@ import subprocess
 import sys
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED = {
-    '.gitignore', 'LICENSE', 'README.md',
+    '.gitignore', 'LICENSE', 'README.md', 'README.pt-BR.md',
+    'ACKNOWLEDGMENTS.md', 'ACKNOWLEDGMENTS.pt-BR.md',
+    'CONTRIBUTING.md', 'CONTRIBUTING.pt-BR.md',
     'docs/COMPATIBILITY.md', 'docs/MANUAL.md', 'docs/LIBRARY.md',
     'docs/AI-WORKFLOW.md', 'docs/NETWORK-AND-PANEL.md',
     'docs/VALIDATION.md', 'docs/PRIVACY.md',
@@ -22,6 +24,17 @@ EXPECTED = {
     'assets/screenshots/zenpm-catalog.png',
     'assets/screenshots/panel-remote.png',
 }
+EXPECTED.update({
+    'docs/en/AI-WORKFLOW.md',
+    'docs/en/COMPATIBILITY.md',
+    'docs/en/LIBRARY.md',
+    'docs/en/MANUAL.md',
+    'docs/en/NETWORK-AND-PANEL.md',
+    'docs/en/PARITY-AND-MAINTENANCE.md',
+    'docs/en/PRIVACY.md',
+    'docs/en/SCREENSHOTS.md',
+    'docs/en/VALIDATION.md',
+})
 REVIEWED_PNG = {
     'assets/screenshots/panel-remote.png': '0d73a5ed8e195cf87b37c2b5fd58927e9f7e46f5fade5546411ca621121bdefe',
     'assets/screenshots/opds-catalogs.png': '473beac64bfa79b3f1403be1b165cc8f4052763b5f2dcdce77510e79ea40a2c2',

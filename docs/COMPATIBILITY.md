@@ -1,5 +1,8 @@
 # Compatibilidade
 
+[English](en/COMPATIBILITY.md) · **Português (Brasil)** · [Início](../README.pt-BR.md)
+
+
 | Item | Paperwhite 4 | Básico 2022 / KT5 |
 |---|---|---|
 | Geração | 10ª | 11ª |
